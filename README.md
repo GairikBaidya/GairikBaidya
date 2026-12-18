@@ -11,6 +11,8 @@
 <!-- Profile Views & Social Badges — komarev.com is the most reliable view counter -->
 <img src="https://komarev.com/ghpvc/?username=GairikBaidya&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
 &nbsp;
+<a href="https://gairikbaidya.bingecoder.in/">Official Portfolio</a>
+&nbsp;
 <a href="https://www.linkedin.com/in/gairikbaidya/">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
