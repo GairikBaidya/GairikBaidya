@@ -3,16 +3,23 @@
 </p>
 
 <p align="center">
-  <a href="https://giphy.com/gifs/lets-go-roll-out-I452gKlhTjjejVK68A"><img src="https://media.giphy.com/media/I452gKlhTjjejVK68A/giphy.gif" alt="Let's Go dance GIF" width="30%" align="middle"></a>
-  <a href="https://giphy.com/gifs/mine-the-revenant-330x069s9rXvq"><img src="https://media.giphy.com/media/330x069s9rXvq/giphy.gif" alt="Jordan Belfort in The Wolf of Wall Street" width="30%" align="middle"></a>
-  <a href="https://giphy.com/gifs/RespectiveCollective-nvidia-revival-revive-48Fp8UH9YbN7ykCQOC"><img src="https://media.giphy.com/media/48Fp8UH9YbN7ykCQOC/200w.gif" alt="Jensen Huang in NVIDIA Revival" width="30%" align="middle"></a>
+  <a href="https://giphy.com/gifs/lets-go-roll-out-I452gKlhTjjejVK68A"><img src="https://media.giphy.com/media/I452gKlhTjjejVK68A/giphy.gif" alt="Let's Go dance GIF" width="13.5%" align="middle"></a>
+  <a href="https://giphy.com/gifs/mine-the-revenant-330x069s9rXvq"><img src="https://media.giphy.com/media/330x069s9rXvq/giphy.gif" alt="Jordan Belfort in The Wolf of Wall Street" width="27%" align="middle"></a>
+  <a href="https://giphy.com/gifs/RespectiveCollective-nvidia-revival-revive-48Fp8UH9YbN7ykCQOC"><img src="https://media.giphy.com/media/48Fp8UH9YbN7ykCQOC/200w.gif" alt="Jensen Huang in NVIDIA Revival" width="13%" align="middle"></a>
 </p>
 
-I'm **Gairik Baidya**, a full-stack developer in India. I build web apps and experiment with AI and machine learning.
+<p align="center">
+  I'm <strong>Gairik Baidya</strong>, a full-stack developer in India. I build web apps and experiment with AI and machine learning.
+</p>
 
-[Portfolio](https://gairikbaidya.bingecoder.in/) · [LinkedIn](https://www.linkedin.com/in/gairikbaidya/) · [Email](mailto:gairikbaidya@gmail.com)
-
-**Projects** · [CollabCode](https://github.com/GairikBaidya/CollabCode-Real-Time-Collaborative-Web-IDE) · [SnapCart](https://github.com/GairikBaidya/SnapCart-Full-Stack-Grocery-Delivery-Website) · [AWS Data Pipeline](https://github.com/GairikBaidya/AWS-Event-Driven-Data-Ingestion-Pipeline) · [Multimodal Sentiment Analysis](https://github.com/GairikBaidya/Multimodal-Sentiment-Analysis)
+<p align="center">
+  <a href="https://gairikbaidya.bingecoder.in/"><img src="profile/links/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://github.com/GairikBaidya"><img src="profile/links/github.svg" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/gairikbaidya/"><img src="profile/links/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://medium.com/@gairikbaidya"><img src="profile/links/medium.svg" alt="Medium"></a>
+  <a href="https://x.com/gairikbaidya2"><img src="profile/links/x.svg" alt="X"></a>
+  <a href="mailto:gairikbaidya@gmail.com"><img src="profile/links/email.svg" alt="Email"></a>
+</p>
 
 ## Skills
 

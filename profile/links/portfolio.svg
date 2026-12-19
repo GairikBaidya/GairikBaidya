@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="34" viewBox="0 0 96 34" role="img" aria-labelledby="title">
+  <title id="title">Portfolio</title>
+  <style>
+    .button{fill:#f6f8fc;stroke:#d5dfef}.label{fill:#172538;font:600 12px system-ui,sans-serif;text-anchor:middle}
+    .icon{color:#5b42b8;transform-origin:center;transform-box:fill-box;animation:float 4.4s ease-in-out 0s infinite}
+    @keyframes float{0%,25%,100%{transform:translateY(0)}10%{transform:translateY(-2px) scale(1.12)}}
+    @media(prefers-color-scheme:dark){.button{fill:#18212e;stroke:#39485c}.label{fill:#e7edf6}.icon{color:#b6a1ff}}
+    @media(prefers-reduced-motion:reduce){.icon{animation:none}}
+  </style>
+  <rect class="button" x=".5" y="2.5" width="95" height="29" rx="9"/>
+  <g transform="translate(10 8) scale(.75)"><g class="icon" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="3.5" ry="8"/><path d="M4 12h16"/></g></g>
+  <text class="label" x="58" y="21.2">Portfolio</text>
+</svg>
