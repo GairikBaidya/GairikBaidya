@@ -132,7 +132,8 @@ function inPortrait(x, y) {
   return inside;
 }
 
-await card('header', 1280, 420, config.fullName + ' | ' + config.role + ' | ' + config.location, (theme, mode) => {
+const headerSummary = 'Pixel portrait of ' + config.fullName + ' | ' + config.role + ' | ' + config.location;
+await card('header', 1280, 420, headerSummary, (theme, mode) => {
   let photo = '';
   for (let x = 0; x < 40; x++) {
     let column = '';
@@ -360,7 +361,7 @@ function picture(id, alt, size, href) {
 }
 
 const groups = [
-  [picture('header', config.fullName + ' | ' + config.role + ' | ' + config.location, 100)],
+  [picture('header', headerSummary, 100)],
   [picture('about', 'About: ' + config.about.map(([message]) => message).join('. '), 100)],
   [picture('stack', 'Tech stack: ' + config.stack.map(([name]) => name).join(', '), 100)],
   [picture('stats', 'GitHub stats: ' + describeMetrics + (isSample ? ' (sample data)' : ''), 49),
