@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: Commits 66, PRs 0, Issues 0, Stars 20, Repos 25" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: Commits 67, PRs 0, Issues 0, Stars 20, Repos 25" src="profile/cards/stats-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Public code by language: Jupyter Notebook 47%, JavaScript 22%, TypeScript 15%, HTML 7%, CSS 6%, Python 3%" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="77 contributions. Current streak: 2 days. Longest streak: 4 days, Jun 23 - Jun 26." src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="78 contributions. Current streak: 2 days. Longest streak: 4 days, Jun 23 - Jun 26." src="profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
