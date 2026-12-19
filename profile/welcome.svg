@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="108" viewBox="0 0 460 108" role="img" aria-labelledby="title">
+  <title id="title">Welcome to my GitHub profile</title>
+  <defs>
+    <linearGradient id="letter-color" x2="0" y2="1">
+      <stop offset="0" stop-color="#81f2ff"/>
+      <stop offset=".42" stop-color="#bceaff"/>
+      <stop offset=".43" stop-color="#8b86ff"/>
+      <stop offset=".7" stop-color="#c68aff"/>
+      <stop offset=".71" stop-color="#f99bd7"/>
+      <stop offset="1" stop-color="#ffb6df"/>
+    </linearGradient>
+    <path id="spark" d="M0 -8 Q1.1 -1.1 8 0 Q1.1 1.1 0 8 Q-1.1 1.1 -8 0 Q-1.1 -1.1 0 -8Z"/>
+    <text id="welcome" x="0" y="0" textLength="159" lengthAdjust="spacingAndGlyphs">WELCOME</text>
+    <text id="to-my" x="0" y="0" textLength="106" lengthAdjust="spacingAndGlyphs">TO MY</text>
+    <text id="github" x="0" y="0" textLength="143" lengthAdjust="spacingAndGlyphs">GITHUB</text>
+    <text id="profile" x="0" y="0" textLength="149" lengthAdjust="spacingAndGlyphs">PROFILE</text>
+  </defs>
+  <style>
+    text{font-family:"Arial Black",system-ui,sans-serif;font-size:35px;font-weight:950;text-anchor:middle;paint-order:stroke fill;stroke-linejoin:round}
+    .edge{fill:#223f87;stroke:#223f87;stroke-width:3}
+    .face{fill:url(#letter-color);stroke:#3646a2;stroke-width:2}
+    .word{transform-box:fill-box;transform-origin:center;animation:bounce 2.8s ease-in-out infinite}
+    .twinkle{animation:twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes bounce{
+      0%,100%{transform:translateY(0) rotate(-1.5deg)}
+      35%{transform:translateY(-3px) rotate(1deg)}
+      70%{transform:translateY(1.5px) rotate(-.5deg)}
+    }
+    @keyframes twinkle{
+      0%,100%{opacity:.46;transform:scale(.65) rotate(-12deg)}
+      48%{opacity:1;transform:scale(1.14) rotate(12deg)}
+    }
+    @media(prefers-reduced-motion:reduce){.word,.twinkle{animation:none}}
+  </style>
+  <g transform="translate(154 41)"><g class="word">
+    <use href="#welcome" class="edge" x="1" y="4"/>
+    <use href="#welcome" class="face"/>
+  </g></g>
+  <g transform="translate(299 41)"><g class="word" style="animation-delay:-.55s">
+    <use href="#to-my" class="edge" x="1" y="4"/>
+    <use href="#to-my" class="face"/>
+  </g></g>
+  <g transform="translate(148 86)"><g class="word" style="animation-delay:-1.15s">
+    <use href="#github" class="edge" x="1" y="4"/>
+    <use href="#github" class="face"/>
+  </g></g>
+  <g transform="translate(308 86)"><g class="word" style="animation-delay:-1.7s">
+    <use href="#profile" class="edge" x="1" y="4"/>
+    <use href="#profile" class="face"/>
+  </g></g>
+  <g transform="translate(49 29)"><g class="twinkle">
+    <use href="#spark" fill="#8985ff"/>
+  </g></g>
+  <g transform="translate(393 28)"><g class="twinkle" style="animation-delay:-.95s">
+    <use href="#spark" fill="#7cdcf2"/>
+  </g></g>
+  <g transform="translate(412 46) scale(.55)"><g class="twinkle" style="animation-delay:-1.3s">
+    <use href="#spark" fill="#f498d4"/>
+  </g></g>
+  <g transform="translate(53 73) scale(.65)"><g class="twinkle" style="animation-delay:-1.7s">
+    <use href="#spark" fill="#f498d4"/>
+  </g></g>
+</svg>

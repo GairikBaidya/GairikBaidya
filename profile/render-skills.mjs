@@ -42,9 +42,9 @@ for (const [category, entries] of Object.entries(skills)) {
 <text class="label" x="39" y="23.5">${accessible}</text>
 </svg>
 `);
-    images.push(`<img src="profile/skills/${filename}" alt="${accessible}" height="38">`);
+    images.push(`<img src="profile/skills/${filename}" alt="${accessible}" height="30">`);
   }
-  rows.push(`### ${category}\n\n<p>${images.join(' ')}</p>`);
+  rows.push(`<p><strong>${escape(category)}</strong><br>\n${images.join(' ')}\n</p>`);
 }
 
 await mkdir(directory, { recursive: true });
