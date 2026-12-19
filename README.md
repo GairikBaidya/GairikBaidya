@@ -12,66 +12,31 @@ I'm **Gairik Baidya**, a full-stack developer in India. I build web apps and exp
 
 ### Languages & markup
 
-<img src="profile/skills/javascript.svg" alt="JavaScript" height="38">
-<img src="profile/skills/typescript.svg" alt="TypeScript" height="38">
-<img src="profile/skills/python.svg" alt="Python" height="38">
-<img src="profile/skills/html5.svg" alt="HTML5" height="38">
-<img src="profile/skills/css3.svg" alt="CSS3" height="38">
-<img src="profile/skills/java.svg" alt="Java" height="38">
-<img src="profile/skills/c.svg" alt="C" height="38">
-<img src="profile/skills/php.svg" alt="PHP" height="38">
+<p><img src="profile/skills/javascript.svg" alt="JavaScript" height="38"> <img src="profile/skills/typescript.svg" alt="TypeScript" height="38"> <img src="profile/skills/python.svg" alt="Python" height="38"> <img src="profile/skills/html5.svg" alt="HTML5" height="38"> <img src="profile/skills/css3.svg" alt="CSS3" height="38"> <img src="profile/skills/java.svg" alt="Java" height="38"> <img src="profile/skills/c.svg" alt="C" height="38"> <img src="profile/skills/php.svg" alt="PHP" height="38"></p>
 
 ### Frontend
 
-<img src="profile/skills/react.svg" alt="React" height="38">
-<img src="profile/skills/next-js.svg" alt="Next.js" height="38">
-<img src="profile/skills/tailwind-css.svg" alt="Tailwind CSS" height="38">
-<img src="profile/skills/responsive-design.svg" alt="Responsive design" height="38">
+<p><img src="profile/skills/react.svg" alt="React" height="38"> <img src="profile/skills/next-js.svg" alt="Next.js" height="38"> <img src="profile/skills/tailwind-css.svg" alt="Tailwind CSS" height="38"> <img src="profile/skills/responsive-design.svg" alt="Responsive design" height="38"></p>
 
 ### Backend & APIs
 
-<img src="profile/skills/node-js.svg" alt="Node.js" height="38">
-<img src="profile/skills/express.svg" alt="Express" height="38">
-<img src="profile/skills/rest-apis.svg" alt="REST APIs" height="38">
-<img src="profile/skills/websockets.svg" alt="WebSockets" height="38">
-<img src="profile/skills/api-first-architecture.svg" alt="API-first architecture" height="38">
+<p><img src="profile/skills/node-js.svg" alt="Node.js" height="38"> <img src="profile/skills/express.svg" alt="Express" height="38"> <img src="profile/skills/rest-apis.svg" alt="REST APIs" height="38"> <img src="profile/skills/websockets.svg" alt="WebSockets" height="38"> <img src="profile/skills/api-first-architecture.svg" alt="API-first architecture" height="38"></p>
 
 ### AI & machine learning
 
-<img src="profile/skills/llm-api-integration.svg" alt="LLM API integration" height="38">
-<img src="profile/skills/tensorflow.svg" alt="TensorFlow" height="38">
-<img src="profile/skills/scikit-learn.svg" alt="scikit-learn" height="38">
-<img src="profile/skills/opencv.svg" alt="OpenCV" height="38">
-<img src="profile/skills/streamlit.svg" alt="Streamlit" height="38">
-<img src="profile/skills/numpy.svg" alt="NumPy" height="38">
-<img src="profile/skills/pandas.svg" alt="Pandas" height="38">
-<img src="profile/skills/cnns-multimodal-ml.svg" alt="CNNs &amp; multimodal ML" height="38">
+<p><img src="profile/skills/llm-api-integration.svg" alt="LLM API integration" height="38"> <img src="profile/skills/tensorflow.svg" alt="TensorFlow" height="38"> <img src="profile/skills/scikit-learn.svg" alt="scikit-learn" height="38"> <img src="profile/skills/opencv.svg" alt="OpenCV" height="38"> <img src="profile/skills/streamlit.svg" alt="Streamlit" height="38"> <img src="profile/skills/numpy.svg" alt="NumPy" height="38"> <img src="profile/skills/pandas.svg" alt="Pandas" height="38"> <img src="profile/skills/cnns-multimodal-ml.svg" alt="CNNs &amp; multimodal ML" height="38"></p>
 
 ### Databases
 
-<img src="profile/skills/mongodb.svg" alt="MongoDB" height="38">
-<img src="profile/skills/mysql.svg" alt="MySQL" height="38">
-<img src="profile/skills/postgresql.svg" alt="PostgreSQL" height="38">
-<img src="profile/skills/supabase.svg" alt="Supabase" height="38">
+<p><img src="profile/skills/mongodb.svg" alt="MongoDB" height="38"> <img src="profile/skills/mysql.svg" alt="MySQL" height="38"> <img src="profile/skills/postgresql.svg" alt="PostgreSQL" height="38"> <img src="profile/skills/supabase.svg" alt="Supabase" height="38"></p>
 
 ### Cloud & DevOps
 
-<img src="profile/skills/aws.svg" alt="AWS" height="38">
-<img src="profile/skills/vercel.svg" alt="Vercel" height="38">
-<img src="profile/skills/git.svg" alt="Git" height="38">
-<img src="profile/skills/github.svg" alt="GitHub" height="38">
-<img src="profile/skills/linux.svg" alt="Linux" height="38">
-<img src="profile/skills/ci-cd.svg" alt="CI/CD" height="38">
+<p><img src="profile/skills/aws.svg" alt="AWS" height="38"> <img src="profile/skills/vercel.svg" alt="Vercel" height="38"> <img src="profile/skills/git.svg" alt="Git" height="38"> <img src="profile/skills/github.svg" alt="GitHub" height="38"> <img src="profile/skills/linux.svg" alt="Linux" height="38"> <img src="profile/skills/ci-cd.svg" alt="CI/CD" height="38"></p>
 
 ### Tools, design & workflow
 
-<img src="profile/skills/vs-code.svg" alt="VS Code" height="38">
-<img src="profile/skills/figma.svg" alt="Figma" height="38">
-<img src="profile/skills/power-bi.svg" alt="Power BI" height="38">
-<img src="profile/skills/after-effects.svg" alt="After Effects" height="38">
-<img src="profile/skills/premiere-pro.svg" alt="Premiere Pro" height="38">
-<img src="profile/skills/photoshop.svg" alt="Photoshop" height="38">
-<img src="profile/skills/agile-scrum.svg" alt="Agile / Scrum" height="38">
+<p><img src="profile/skills/vs-code.svg" alt="VS Code" height="38"> <img src="profile/skills/figma.svg" alt="Figma" height="38"> <img src="profile/skills/power-bi.svg" alt="Power BI" height="38"> <img src="profile/skills/after-effects.svg" alt="After Effects" height="38"> <img src="profile/skills/premiere-pro.svg" alt="Premiere Pro" height="38"> <img src="profile/skills/photoshop.svg" alt="Photoshop" height="38"> <img src="profile/skills/agile-scrum.svg" alt="Agile / Scrum" height="38"></p>
 
 <!-- skills:end -->
 

@@ -44,7 +44,7 @@ for (const [category, entries] of Object.entries(skills)) {
 `);
     images.push(`<img src="profile/skills/${filename}" alt="${accessible}" height="38">`);
   }
-  rows.push(`### ${category}\n\n` + images.join('\n'));
+  rows.push(`### ${category}\n\n<p>${images.join(' ')}</p>`);
 }
 
 await mkdir(directory, { recursive: true });
