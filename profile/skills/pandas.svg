@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="38" viewBox="0 0 93 38" role="img" aria-labelledby="title">
+<title id="title">Pandas</title>
+<style>
+.chip{fill:#f6f8fa;stroke:#d8dee4}.label{fill:#24292f;font:600 13px system-ui,sans-serif}
+.monogram{font:700 9px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.icon{transform-box:fill-box;transform-origin:center;animation:nod 5.3s ease-in-out 1.62s infinite}
+@keyframes nod{0%,24%,100%{transform:translateY(0) rotate(0)}8%{transform:translateY(-2px) rotate(-10deg)}16%{transform:translateY(0) rotate(6deg)}}
+@media(prefers-color-scheme:dark){.chip{fill:#18212b;stroke:#354354}.label{fill:#edf2f8}}
+@media(prefers-reduced-motion:reduce){.icon{animation:none}}
+</style>
+<rect class="chip" x=".5" y="2.5" width="92" height="33" rx="8"/>
+<g class="icon"><path d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z" transform="translate(12 10) scale(.75)" fill="#546478"/></g>
+<text class="label" x="39" y="23.5">Pandas</text>
+</svg>

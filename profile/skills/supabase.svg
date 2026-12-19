@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="38" viewBox="0 0 108 38" role="img" aria-labelledby="title">
+<title id="title">Supabase</title>
+<style>
+.chip{fill:#f6f8fa;stroke:#d8dee4}.label{fill:#24292f;font:600 13px system-ui,sans-serif}
+.monogram{font:700 9px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.icon{transform-box:fill-box;transform-origin:center;animation:nod 5.3s ease-in-out 0.81s infinite}
+@keyframes nod{0%,24%,100%{transform:translateY(0) rotate(0)}8%{transform:translateY(-2px) rotate(-10deg)}16%{transform:translateY(0) rotate(6deg)}}
+@media(prefers-color-scheme:dark){.chip{fill:#18212b;stroke:#354354}.label{fill:#edf2f8}}
+@media(prefers-reduced-motion:reduce){.icon{animation:none}}
+</style>
+<rect class="chip" x=".5" y="2.5" width="107" height="33" rx="8"/>
+<g class="icon"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z" transform="translate(12 10) scale(.75)" fill="#16784f"/></g>
+<text class="label" x="39" y="23.5">Supabase</text>
+</svg>

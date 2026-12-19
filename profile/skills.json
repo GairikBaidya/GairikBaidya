@@ -1,0 +1,58 @@
+{
+  "Languages & markup": [
+    ["JavaScript", "Javascript", "d3a300"],
+    ["TypeScript", "Typescript"],
+    ["Python", "Python"],
+    ["HTML5", "Html5"],
+    ["CSS3", "Css"],
+    ["Java", "Openjdk", "d04535"],
+    ["C", "C"],
+    ["PHP", "Php"]
+  ],
+  "Frontend": [
+    ["React", "React", "087d9c"],
+    ["Next.js", "Nextdotjs"],
+    ["Tailwind CSS", "Tailwindcss", "087993"],
+    ["Responsive design", "", "2563eb"]
+  ],
+  "Backend & APIs": [
+    ["Node.js", "Nodedotjs"],
+    ["Express", "Express"],
+    ["REST APIs", "Postman"],
+    ["WebSockets", "Socketdotio"],
+    ["API-first architecture", ""]
+  ],
+  "AI & machine learning": [
+    ["LLM API integration", ""],
+    ["TensorFlow", "Tensorflow"],
+    ["scikit-learn", "Scikitlearn", "b75512"],
+    ["OpenCV", "Opencv"],
+    ["Streamlit", "Streamlit"],
+    ["NumPy", "Numpy"],
+    ["Pandas", "Pandas"],
+    ["CNNs & multimodal ML", ""]
+  ],
+  "Databases": [
+    ["MongoDB", "Mongodb", "177844"],
+    ["MySQL", "Mysql"],
+    ["PostgreSQL", "Postgresql"],
+    ["Supabase", "Supabase", "16784f"]
+  ],
+  "Cloud & DevOps": [
+    ["AWS", "", "ba5900", "AWS"],
+    ["Vercel", "Vercel"],
+    ["Git", "Git"],
+    ["GitHub", "Github"],
+    ["Linux", "Linux", "9b6300"],
+    ["CI/CD", "Githubactions"]
+  ],
+  "Tools, design & workflow": [
+    ["VS Code", "", "077bb5", "VS"],
+    ["Figma", "Figma"],
+    ["Power BI", "", "947200", "BI"],
+    ["After Effects", "", "6d57c7", "Ae"],
+    ["Premiere Pro", "", "6d57c7", "Pr"],
+    ["Photoshop", "", "087cbd", "Ps"],
+    ["Agile / Scrum", "Jira"]
+  ]
+}

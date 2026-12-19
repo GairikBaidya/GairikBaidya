@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="38" viewBox="0 0 86 38" role="img" aria-labelledby="title">
+<title id="title">HTML5</title>
+<style>
+.chip{fill:#f6f8fa;stroke:#d8dee4}.label{fill:#24292f;font:600 13px system-ui,sans-serif}
+.monogram{font:700 9px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.icon{transform-box:fill-box;transform-origin:center;animation:nod 5.3s ease-in-out 0.81s infinite}
+@keyframes nod{0%,24%,100%{transform:translateY(0) rotate(0)}8%{transform:translateY(-2px) rotate(-10deg)}16%{transform:translateY(0) rotate(6deg)}}
+@media(prefers-color-scheme:dark){.chip{fill:#18212b;stroke:#354354}.label{fill:#edf2f8}}
+@media(prefers-reduced-motion:reduce){.icon{animation:none}}
+</style>
+<rect class="chip" x=".5" y="2.5" width="85" height="33" rx="8"/>
+<g class="icon"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" transform="translate(12 10) scale(.75)" fill="#E34F26"/></g>
+<text class="label" x="39" y="23.5">HTML5</text>
+</svg>

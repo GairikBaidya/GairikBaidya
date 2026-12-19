@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="38" viewBox="0 0 71 38" role="img" aria-labelledby="title">
+<title id="title">Git</title>
+<style>
+.chip{fill:#f6f8fa;stroke:#d8dee4}.label{fill:#24292f;font:600 13px system-ui,sans-serif}
+.monogram{font:700 9px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.icon{transform-box:fill-box;transform-origin:center;animation:nod 5.3s ease-in-out 0.54s infinite}
+@keyframes nod{0%,24%,100%{transform:translateY(0) rotate(0)}8%{transform:translateY(-2px) rotate(-10deg)}16%{transform:translateY(0) rotate(6deg)}}
+@media(prefers-color-scheme:dark){.chip{fill:#18212b;stroke:#354354}.label{fill:#edf2f8}}
+@media(prefers-reduced-motion:reduce){.icon{animation:none}}
+</style>
+<rect class="chip" x=".5" y="2.5" width="70" height="33" rx="8"/>
+<g class="icon"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" transform="translate(12 10) scale(.75)" fill="#F03C2E"/></g>
+<text class="label" x="39" y="23.5">Git</text>
+</svg>

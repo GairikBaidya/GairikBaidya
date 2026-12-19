@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" role="img" aria-labelledby="title">
+<title id="title">Streamlit</title>
+<style>
+.chip{fill:#f6f8fa;stroke:#d8dee4}.label{fill:#24292f;font:600 13px system-ui,sans-serif}
+.monogram{font:700 9px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.icon{transform-box:fill-box;transform-origin:center;animation:nod 5.3s ease-in-out 1.08s infinite}
+@keyframes nod{0%,24%,100%{transform:translateY(0) rotate(0)}8%{transform:translateY(-2px) rotate(-10deg)}16%{transform:translateY(0) rotate(6deg)}}
+@media(prefers-color-scheme:dark){.chip{fill:#18212b;stroke:#354354}.label{fill:#edf2f8}}
+@media(prefers-reduced-motion:reduce){.icon{animation:none}}
+</style>
+<rect class="chip" x=".5" y="2.5" width="115" height="33" rx="8"/>
+<g class="icon"><path d="M16.673 11.32l6.862-3.618c.233-.136.554.12.442.387L20.463 17.1zm-8.556-.229l3.473-5.187c.203-.328.578-.316.793-.028l7.886 11.75zm-3.375 7.25c-.28 0-.835-.284-.993-.716l-3.72-9.46c-.118-.331.139-.614.48-.464l19.474 10.306c-.149.147-.453.337-.72.334z" transform="translate(12 10) scale(.75)" fill="#FF4B4B"/></g>
+<text class="label" x="39" y="23.5">Streamlit</text>
+</svg>
