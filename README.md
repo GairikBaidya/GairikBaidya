@@ -2,6 +2,12 @@
   <img src="profile/welcome.svg" alt="Welcome to my GitHub profile" width="460">
 </p>
 
+<p align="center">
+  <a href="https://giphy.com/gifs/lets-go-roll-out-I452gKlhTjjejVK68A"><img src="https://media.giphy.com/media/I452gKlhTjjejVK68A/giphy.gif" alt="Let's Go dance GIF" width="30%" align="middle"></a>
+  <a href="https://giphy.com/gifs/mine-the-revenant-330x069s9rXvq"><img src="https://media.giphy.com/media/330x069s9rXvq/giphy.gif" alt="Jordan Belfort in The Wolf of Wall Street" width="30%" align="middle"></a>
+  <a href="https://giphy.com/gifs/RespectiveCollective-nvidia-revival-revive-48Fp8UH9YbN7ykCQOC"><img src="https://media.giphy.com/media/48Fp8UH9YbN7ykCQOC/giphy.gif" alt="Jensen Huang in NVIDIA Revival" width="30%" align="middle"></a>
+</p>
+
 I'm **Gairik Baidya**, a full-stack developer in India. I build web apps and experiment with AI and machine learning.
 
 [Portfolio](https://gairikbaidya.bingecoder.in/) · [LinkedIn](https://www.linkedin.com/in/gairikbaidya/) · [Email](mailto:gairikbaidya@gmail.com)
